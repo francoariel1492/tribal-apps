@@ -1,0 +1,32 @@
+import { type SiteCopy } from '../content/copy';
+
+export function Services({ t }: { t: SiteCopy }) {
+  return (
+    <section id="services" className="scroll-mt-20 px-5 py-24 sm:px-8 md:py-32">
+      <div className="mx-auto max-w-6xl">
+        <div className="grid gap-6 md:grid-cols-12">
+          <div className="md:col-span-4">
+            <p className="eyebrow">{t.services.eyebrow}</p>
+            <h2 className="section-title mt-4">{t.services.title}</h2>
+          </div>
+          <ul className="md:col-span-8">
+            {t.services.items.map((item, index) => (
+              <li
+                key={item.title}
+                className="grid grid-cols-[2.5rem_1fr] gap-4 border-t border-line py-8 first:border-t-0 first:pt-0 sm:grid-cols-[3rem_1fr] sm:gap-6"
+              >
+                <span className="font-display text-2xl text-accent">0{index + 1}</span>
+                <div>
+                  <h3 className="text-xl font-semibold tracking-tight">{item.title}</h3>
+                  <p className="mt-2 max-w-xl text-base leading-relaxed text-muted">
+                    {item.description}
+                  </p>
+                </div>
+              </li>
+            ))}
+          </ul>
+        </div>
+      </div>
+    </section>
+  );
+}

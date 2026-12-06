@@ -1,0 +1,4 @@
+# Production SPA fallback: send direct visits to the app shell so /en and /es load.
+# Netlify and Cloudflare Pages read this file; for other hosts see the README.
+/        /en    302
+/*       /index.html   200
