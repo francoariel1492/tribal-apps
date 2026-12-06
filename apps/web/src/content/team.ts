@@ -31,7 +31,7 @@ export const team: TeamMember[] = [
       en: 'Handles the first conversation, learns what you need, and helps define the next step.',
       es: 'Lleva la primera conversación, entiende lo que necesitás y ayuda a definir el siguiente paso.',
     },
-    links: [{ label: 'Instagram', url: 'https://www.instagram.com/percyrichter/' }],
+    links: [],
   },
   {
     name: 'Franco Parente',
