@@ -1,5 +1,6 @@
 import { type Lang, type SiteCopy } from '../content/copy';
 import { projects } from '../content/projects';
+import { ProjectCarousel } from './ProjectCarousel';
 
 export function Work({ lang, t }: { lang: Lang; t: SiteCopy }) {
   return (
@@ -15,13 +16,8 @@ export function Work({ lang, t }: { lang: Lang; t: SiteCopy }) {
               className="grid items-start gap-8 md:grid-cols-12 md:gap-12"
             >
               <div className={index % 2 === 1 ? 'md:order-2 md:col-span-7' : 'md:col-span-7'}>
-                {project.screenshot ? (
-                  <img
-                    src={project.screenshot}
-                    alt=""
-                    loading="lazy"
-                    className="w-full rounded-2xl border border-line object-cover"
-                  />
+                {project.screenshots.length > 0 ? (
+                  <ProjectCarousel name={project.name} screenshots={project.screenshots} t={t.work} />
                 ) : (
                   <div
                     aria-hidden="true"

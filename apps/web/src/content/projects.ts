@@ -1,11 +1,14 @@
 import type { Lang } from './copy';
-import clubMorowaShot from '../assets/projects/club-morowa.png';
-import mcPetLoversShot from '../assets/projects/mc-pet-lovers.png';
+import clubMorowaPortal from '../assets/projects/club-morowa-portal.png';
+import clubMorowaReports from '../assets/projects/club-morowa-reportes.png';
+import mcPetLoversDashboard from '../assets/projects/mc-pet-lovers-dashboard.png';
+import mcPetLoversReports from '../assets/projects/mc-pet-lovers-reportes.png';
 
 export interface Project {
   slug: string;
   name: string;
-  screenshot?: string;
+  /** Screenshots shown in the project carousel. The first one is the cover. */
+  screenshots: string[];
   url?: string;
   summary: Record<Lang, string>;
   problem: Record<Lang, string>;
@@ -22,8 +25,8 @@ export const projects: Project[] = [
   {
     slug: 'club-morowa',
     name: 'Club Morowa',
-    screenshot: clubMorowaShot,
-    url: 'https://club-morowa.onrender.com/',
+    screenshots: [clubMorowaPortal, clubMorowaReports],
+
     summary: {
       en: 'Loyalty platform for a clothing brand. Customers earn points and redeem benefits, while the team manages purchases, campaigns and reports from an admin panel.',
       es: 'Plataforma de fidelización para una marca de indumentaria. Las clientas acumulan puntos y canjean beneficios, y el equipo gestiona compras, campañas y reportes desde un panel administrativo.',
@@ -40,7 +43,7 @@ export const projects: Project[] = [
   {
     slug: 'mc-pet-lovers-malta',
     name: 'MC Pet Lovers Malta',
-    screenshot: mcPetLoversShot,
+    screenshots: [mcPetLoversDashboard, mcPetLoversReports],
     summary: {
       en: 'Web app to manage a pet care business in Malta: clients and their dogs, quotes, bookings, payments, calendar, reports and email notifications.',
       es: 'Aplicación web para gestionar un negocio de cuidado de mascotas en Malta: clientes y sus perros, cotizaciones, reservas, pagos, calendario, reportes y notificaciones por email.',

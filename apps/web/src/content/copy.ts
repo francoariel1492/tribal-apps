@@ -37,6 +37,10 @@ export interface SiteCopy {
     built: string;
     outcome: string;
     visit: string;
+    screenshots: string;
+    previous: string;
+    next: string;
+    goTo: string;
   };
   process: {
     eyebrow: string;
@@ -133,6 +137,10 @@ export const copy: Record<Lang, SiteCopy> = {
       built: 'What we built',
       outcome: 'Verified outcome',
       visit: 'Visit project',
+      screenshots: 'Project screenshots',
+      previous: 'Previous screenshot',
+      next: 'Next screenshot',
+      goTo: 'Show screenshot',
     },
     process: {
       eyebrow: 'How we work',
@@ -251,6 +259,10 @@ export const copy: Record<Lang, SiteCopy> = {
       built: 'Lo que construimos',
       outcome: 'Resultado verificado',
       visit: 'Ver proyecto',
+      screenshots: 'Capturas del proyecto',
+      previous: 'Captura anterior',
+      next: 'Captura siguiente',
+      goTo: 'Ver captura',
     },
     process: {
       eyebrow: 'Cómo trabajamos',
