@@ -7,6 +7,7 @@ import { Hero } from '../components/Hero';
 import { Process } from '../components/Process';
 import { Services } from '../components/Services';
 import { Team } from '../components/Team';
+import { Ticker } from '../components/Ticker';
 import { Work } from '../components/Work';
 import { copy, isLang, type Lang } from '../content/copy';
 import { projects } from '../content/projects';
@@ -53,6 +54,7 @@ export function LocalePage() {
       <Header lang={lang} t={t} hasWork={hasWork} />
       <main id="main" className="flex-1">
         <Hero lang={lang} t={t} hasWork={hasWork} />
+        <Ticker t={t} />
         {hasWork && <Work lang={lang} t={t} />}
         <Services t={t} />
         <Process t={t} />

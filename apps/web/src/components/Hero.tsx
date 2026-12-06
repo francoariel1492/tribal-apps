@@ -10,9 +10,13 @@ interface HeroProps {
 export function Hero({ t, hasWork }: HeroProps) {
   return (
     <section id="top" className="relative overflow-hidden">
-      <div className="mx-auto grid max-w-6xl items-center gap-14 px-5 pb-20 pt-14 sm:px-8 md:grid-cols-12 md:gap-10 md:pb-28 md:pt-24">
+      <div aria-hidden="true" className="hero-grid pointer-events-none absolute inset-0" />
+      <div className="relative mx-auto grid max-w-6xl items-center gap-14 px-5 pb-20 pt-14 sm:px-8 md:grid-cols-12 md:gap-10 md:pb-28 md:pt-24">
         <div className="animate-rise md:col-span-7">
-          <p className="eyebrow">{t.hero.eyebrow}</p>
+          <p className="eyebrow flex items-center gap-3">
+            <span aria-hidden="true" className="live-dot" />
+            {t.hero.eyebrow}
+          </p>
           <h1 className="mt-6 font-display text-5xl leading-[1.02] tracking-tight text-balance sm:text-6xl lg:text-7xl">
             {t.hero.headline}
           </h1>
@@ -40,6 +44,7 @@ export function Hero({ t, hasWork }: HeroProps) {
               height={470}
               className="aspect-[6/5] w-full object-cover"
             />
+            <span aria-hidden="true" className="scan-line" />
           </div>
           <span
             aria-hidden="true"

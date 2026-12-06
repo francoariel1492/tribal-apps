@@ -58,7 +58,7 @@ export function Header({ lang, t, hasWork }: HeaderProps) {
           <ul className="flex items-center gap-7 text-sm text-muted">
             {links.map((link) => (
               <li key={link.id}>
-                <a href={`#${link.id}`} className="transition-colors hover:text-ink">
+                <a href={`#${link.id}`} className="nav-link transition-colors hover:text-ink">
                   {link.label}
                 </a>
               </li>

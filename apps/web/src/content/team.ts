@@ -1,5 +1,5 @@
-import francoPhoto from '../assets/team/franco.jpg';
-import percyPhoto from '../assets/team/percy.jpg';
+import francoPhoto from '../assets/team/franco.png';
+import percyPhoto from '../assets/team/percy.png';
 import type { Lang } from './copy';
 
 export interface TeamMember {
@@ -16,12 +16,12 @@ export interface TeamMember {
 // Add or edit social links here; leave `links` empty to hide them.
 export const team: TeamMember[] = [
   {
-    name: 'Franco "Poncho" Parente',
+    name: 'Franco Parente',
     initials: 'FP',
     photo: francoPhoto,
     photoAlt: {
-      en: 'Franco "Poncho" Parente',
-      es: 'Franco "Poncho" Parente',
+      en: 'Franco Parente',
+      es: 'Franco Parente',
     },
     role: {
       en: 'Full-Stack Developer',
