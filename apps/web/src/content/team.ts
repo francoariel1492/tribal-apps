@@ -16,24 +16,6 @@ export interface TeamMember {
 // Add or edit social links here; leave `links` empty to hide them.
 export const team: TeamMember[] = [
   {
-    name: 'Franco Parente',
-    initials: 'FP',
-    photo: francoPhoto,
-    photoAlt: {
-      en: 'Franco Parente',
-      es: 'Franco Parente',
-    },
-    role: {
-      en: 'IT Department',
-      es: 'Departamento de IT',
-    },
-    bio: {
-      en: 'Leads development and turns business ideas into usable software.',
-      es: 'Lidera el desarrollo y convierte ideas de negocio en software que se puede usar.',
-    },
-    links: [{ label: 'LinkedIn', url: 'https://www.linkedin.com/in/francoariel1492/' }],
-  },
-  {
     name: 'Percy',
     initials: 'P',
     photo: percyPhoto,
@@ -50,5 +32,23 @@ export const team: TeamMember[] = [
       es: 'Lleva la primera conversación, entiende lo que necesitás y ayuda a definir el siguiente paso.',
     },
     links: [{ label: 'Instagram', url: 'https://www.instagram.com/percyrichter/' }],
+  },
+  {
+    name: 'Franco Parente',
+    initials: 'FP',
+    photo: francoPhoto,
+    photoAlt: {
+      en: 'Franco Parente',
+      es: 'Franco Parente',
+    },
+    role: {
+      en: 'IT Department',
+      es: 'Departamento de IT',
+    },
+    bio: {
+      en: 'Leads development and turns business ideas into usable software.',
+      es: 'Lidera el desarrollo y convierte ideas de negocio en software que se puede usar.',
+    },
+    links: [{ label: 'LinkedIn', url: 'https://www.linkedin.com/in/francoariel1492/' }],
   },
 ];
