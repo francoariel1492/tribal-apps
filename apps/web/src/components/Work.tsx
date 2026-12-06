@@ -6,8 +6,8 @@ export function Work({ lang, t }: { lang: Lang; t: SiteCopy }) {
   return (
     <section id="work" className="scroll-mt-20 border-t border-line px-5 py-24 sm:px-8 md:py-32">
       <div className="mx-auto max-w-6xl">
-        <p className="eyebrow">{t.work.eyebrow}</p>
-        <h2 className="section-title mt-4 max-w-2xl">{t.work.title}</h2>
+        <p className="eyebrow text-center md:text-left">{t.work.eyebrow}</p>
+        <h2 className="section-title mx-auto mt-4 max-w-2xl text-center md:mx-0 md:text-left">{t.work.title}</h2>
 
         <div className="mt-16 space-y-24">
           {projects.map((project, index) => (
@@ -28,9 +28,11 @@ export function Work({ lang, t }: { lang: Lang; t: SiteCopy }) {
                 )}
               </div>
 
-              <div className={index % 2 === 1 ? 'md:order-1 md:col-span-5' : 'md:col-span-5'}>
+              <div
+                className={`text-center md:text-left ${index % 2 === 1 ? 'md:order-1 md:col-span-5' : 'md:col-span-5'}`}
+              >
                 <h3 className="font-display text-3xl tracking-tight">{project.name}</h3>
-                <p className="mt-4 text-base leading-relaxed text-muted">
+                <p className="mx-auto mt-4 max-w-md text-base leading-relaxed text-muted md:mx-0">
                   {project.summary[lang]}
                 </p>
                 <dl className="mt-8 space-y-6 border-t border-line pt-6">

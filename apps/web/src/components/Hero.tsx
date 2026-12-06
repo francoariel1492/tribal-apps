@@ -12,18 +12,18 @@ export function Hero({ t, hasWork }: HeroProps) {
     <section id="top" className="relative overflow-hidden">
       <div aria-hidden="true" className="hero-grid pointer-events-none absolute inset-0" />
       <div className="relative mx-auto grid max-w-6xl items-center gap-14 px-5 pb-20 pt-14 sm:px-8 md:grid-cols-12 md:gap-10 md:pb-28 md:pt-24">
-        <div className="animate-rise md:col-span-7">
-          <p className="eyebrow flex items-center gap-3">
+        <div className="animate-rise text-center md:col-span-7 md:text-left">
+          <p className="eyebrow flex items-center justify-center gap-3 md:justify-start">
             <span aria-hidden="true" className="live-dot" />
             {t.hero.eyebrow}
           </p>
           <h1 className="mt-6 font-display text-5xl leading-[1.02] tracking-tight text-balance sm:text-6xl lg:text-7xl">
             {t.hero.headline}
           </h1>
-          <p className="mt-8 max-w-xl text-lg leading-relaxed text-muted sm:text-xl">
+          <p className="mx-auto mt-8 max-w-xl text-lg leading-relaxed text-muted sm:text-xl md:mx-0">
             {t.hero.description}
           </p>
-          <div className="mt-10 flex flex-wrap gap-3">
+          <div className="mt-10 flex flex-wrap justify-center gap-3 md:justify-start">
             <a href="#contact" className="btn-primary">
               {t.hero.primaryCta}
             </a>

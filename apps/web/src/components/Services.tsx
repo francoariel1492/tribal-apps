@@ -6,7 +6,7 @@ export function Services({ t }: { t: SiteCopy }) {
     <section id="services" className="scroll-mt-20 px-5 py-24 sm:px-8 md:py-32">
       <div className="mx-auto max-w-6xl">
         <div className="grid gap-6 md:grid-cols-12">
-          <Reveal className="md:col-span-4">
+          <Reveal className="text-center md:col-span-4 md:text-left">
             <p className="eyebrow">{t.services.eyebrow}</p>
             <h2 className="section-title mt-4">{t.services.title}</h2>
           </Reveal>

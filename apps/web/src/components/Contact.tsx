@@ -73,10 +73,10 @@ export function Contact({ t }: { t: SiteCopy }) {
   return (
     <section id="contact" className="scroll-mt-20 px-5 py-24 sm:px-8 md:py-32">
       <div className="mx-auto grid max-w-6xl gap-14 md:grid-cols-12">
-        <div className="md:col-span-5">
+        <div className="text-center md:col-span-5 md:text-left">
           <p className="eyebrow">{t.contact.eyebrow}</p>
           <h2 className="section-title mt-4">{t.contact.title}</h2>
-          <p className="mt-6 max-w-md leading-relaxed text-muted">{t.contact.intro}</p>
+          <p className="mx-auto mt-6 max-w-md leading-relaxed text-muted md:mx-0">{t.contact.intro}</p>
         </div>
 
         <div className="md:col-span-6 md:col-start-7">

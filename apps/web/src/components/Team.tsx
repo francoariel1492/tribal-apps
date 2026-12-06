@@ -12,10 +12,10 @@ export function Team({ lang, t }: TeamProps) {
     <section id="team" className="scroll-mt-20 px-5 py-24 sm:px-8 md:py-32">
       <div className="mx-auto max-w-6xl">
         <div className="grid gap-6 md:grid-cols-12">
-          <Reveal className="md:col-span-5">
+          <Reveal className="text-center md:col-span-5 md:text-left">
             <p className="eyebrow">{t.team.eyebrow}</p>
             <h2 className="section-title mt-4">{t.team.title}</h2>
-            <p className="mt-6 max-w-md leading-relaxed text-muted">{t.team.remote}</p>
+            <p className="mx-auto mt-6 max-w-md leading-relaxed text-muted md:mx-0">{t.team.remote}</p>
           </Reveal>
 
           <ul className="grid gap-10 sm:grid-cols-2 md:col-span-7 md:gap-8">
