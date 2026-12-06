@@ -33,11 +33,6 @@ export function Work({ lang, t }: { lang: Lang; t: SiteCopy }) {
               </div>
 
               <div className={index % 2 === 1 ? 'md:order-1 md:col-span-5' : 'md:col-span-5'}>
-                {project.devOnly && (
-                  <p className="mb-4 inline-block rounded-full border border-coral px-3 py-1 text-xs text-ink">
-                    {t.work.sampleBadge}
-                  </p>
-                )}
                 <h3 className="font-display text-3xl tracking-tight">{project.name}</h3>
                 <p className="mt-4 text-base leading-relaxed text-muted">
                   {project.summary[lang]}

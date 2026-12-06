@@ -60,7 +60,7 @@ If `SMTP_HOST`, `CONTACT_FROM_EMAIL`, or `CONTACT_TO_EMAIL` is missing, `POST /a
 All site copy lives in `apps/web/src/content/`:
 
 - **Copy (EN/ES):** `copy.ts` for the hero, services, process, contact, navigation, and page titles.
-- **Selected work:** `projects.ts`. Add real entries to `publishedProjects`. Until then the section and its nav links are hidden in production. `sampleProjects` is shown only in development (`npm run dev`) and is never published.
+- **Selected work:** `projects.ts`. Add real entries to `projects`. While the list is empty the section and its nav links are hidden in production.
 - **Team and portraits:** `team.ts`. Replace the initials fallback by setting `photo` to an imported image, and put the image file in `apps/web/src/assets/`. Set `links` for optional social links, or leave it empty.
 - **Contact details:** the site does not publish an email address. The inquiry form delivers to `CONTACT_TO_EMAIL` on the server.
 - **Logo and brand images:** `apps/web/src/assets/`.

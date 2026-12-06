@@ -24,8 +24,8 @@ export const team: TeamMember[] = [
       es: 'Franco Parente',
     },
     role: {
-      en: 'Full-Stack Developer',
-      es: 'Desarrollador full stack',
+      en: 'IT Department',
+      es: 'Departamento de IT',
     },
     bio: {
       en: 'Leads development and turns business ideas into usable software.',

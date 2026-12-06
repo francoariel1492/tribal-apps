@@ -37,7 +37,6 @@ export interface SiteCopy {
     built: string;
     outcome: string;
     visit: string;
-    sampleBadge: string;
   };
   process: {
     eyebrow: string;
@@ -134,7 +133,6 @@ export const copy: Record<Lang, SiteCopy> = {
       built: 'What we built',
       outcome: 'Verified outcome',
       visit: 'Visit project',
-      sampleBadge: 'Sample (development only)',
     },
     process: {
       eyebrow: 'How we work',
@@ -253,7 +251,6 @@ export const copy: Record<Lang, SiteCopy> = {
       built: 'Lo que construimos',
       outcome: 'Resultado verificado',
       visit: 'Ver proyecto',
-      sampleBadge: 'Ejemplo (solo desarrollo)',
     },
     process: {
       eyebrow: 'Cómo trabajamos',
