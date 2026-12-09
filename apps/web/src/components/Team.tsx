@@ -18,12 +18,15 @@ export function Team({ lang, t }: TeamProps) {
             <p className="mx-auto mt-6 max-w-md leading-relaxed text-muted md:mx-0">{t.team.remote}</p>
           </Reveal>
 
-          <ul className="grid gap-10 sm:grid-cols-2 md:col-span-7 md:gap-8">
+          <ul className="grid gap-5 sm:grid-cols-2 md:col-span-7">
             {team.map((member, index) => (
-              <li key={member.name} className="border-t border-line pt-6">
-                <Reveal delay={index * 150} className="flex flex-col gap-5">
+              <li
+                key={member.name}
+                className="rounded-3xl border border-line bg-surface p-6 transition-transform duration-300 hover:-translate-y-1 sm:p-7"
+              >
+                <Reveal delay={index * 150} className="flex h-full flex-col gap-5 text-center md:text-left">
                   {member.photo ? (
-                    <span className="avatar-ring">
+                    <span className="avatar-ring self-center md:self-start">
                       <img
                         src={member.photo}
                         alt={member.photoAlt[lang]}
@@ -32,18 +35,18 @@ export function Team({ lang, t }: TeamProps) {
                       />
                     </span>
                   ) : (
-                    <span aria-hidden="true" className="avatar-ring">
-                      <span className="relative flex aspect-square w-28 items-center justify-center rounded-full bg-panel font-display text-3xl text-paper">
+                    <span aria-hidden="true" className="avatar-ring self-center md:self-start">
+                      <span                       className="relative flex aspect-square w-28 items-center justify-center rounded-full bg-panel font-display text-3xl text-paper">
                         {member.initials}
                       </span>
                     </span>
                   )}
                   <div>
-                    <h3 className="text-xl font-semibold tracking-tight">{member.name}</h3>
-                    <p className="mt-1 text-sm font-medium text-accent">{member.role[lang]}</p>
+                    <h3 className="text-2xl font-semibold tracking-tight">{member.name}</h3>
+                    <p className="mt-2 text-sm font-medium leading-relaxed text-accent">{member.role[lang]}</p>
                     <p className="mt-3 leading-relaxed text-muted">{member.bio[lang]}</p>
                     {member.links.length > 0 && (
-                      <ul className="mt-4 flex flex-wrap gap-4 text-sm">
+                      <ul className="mt-4 flex flex-wrap justify-center gap-4 text-sm md:justify-start">
                         {member.links.map((link) => (
                           <li key={link.url}>
                             <a

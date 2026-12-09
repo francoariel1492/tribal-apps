@@ -85,7 +85,7 @@ export function Contact({ t }: { t: SiteCopy }) {
             onSubmit={(event) => {
               void handleSubmit(event);
             }}
-            className="grid gap-6"
+            className="grid gap-6 text-center md:text-left"
             aria-busy={sending}
           >
             <div className="grid gap-6 sm:grid-cols-2">
@@ -106,7 +106,7 @@ export function Contact({ t }: { t: SiteCopy }) {
                   disabled={sending}
                   aria-invalid={Boolean(errors.name)}
                   aria-describedby={describedBy('name')}
-                  className="field"
+                  className="field text-left"
                 />
                 <FieldError id={`${inputId('name')}-error`} message={errorText('name')} />
               </div>
@@ -128,7 +128,7 @@ export function Contact({ t }: { t: SiteCopy }) {
                   disabled={sending}
                   aria-invalid={Boolean(errors.email)}
                   aria-describedby={describedBy('email')}
-                  className="field"
+                  className="field text-left"
                 />
                 <FieldError id={`${inputId('email')}-error`} message={errorText('email')} />
               </div>
@@ -146,7 +146,7 @@ export function Contact({ t }: { t: SiteCopy }) {
                   update('service', e.target.value as FormValues['service']);
                 }}
                 disabled={sending}
-                className="field"
+                className="field text-left"
               >
                 <option value="">{t.contact.servicePlaceholder}</option>
                 {t.contact.serviceOptions.map((option) => (
@@ -173,12 +173,12 @@ export function Contact({ t }: { t: SiteCopy }) {
                 disabled={sending}
                 aria-invalid={Boolean(errors.message)}
                 aria-describedby={describedBy('message')}
-                className="field min-h-36 resize-y"
+                className="field min-h-36 resize-y text-left"
               />
               <FieldError id={`${inputId('message')}-error`} message={errorText('message')} />
             </div>
 
-            <div className="flex flex-col gap-4 sm:flex-row sm:items-center">
+            <div className="flex flex-col items-center gap-4 md:flex-row md:items-center">
               <button type="submit" className="btn-primary" disabled={sending}>
                 {sending ? t.contact.sending : t.contact.submit}
               </button>

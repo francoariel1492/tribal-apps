@@ -16,20 +16,20 @@ export interface TeamMember {
 // Add or edit social links here; leave `links` empty to hide them.
 export const team: TeamMember[] = [
   {
-    name: 'Percy',
+    name: 'Percy Richter',
     initials: 'P',
     photo: percyPhoto,
     photoAlt: {
-      en: 'Percy',
-      es: 'Percy',
+      en: 'Percy Richter',
+      es: 'Percy Richter',
     },
     role: {
-      en: 'Business Development Representative',
-      es: 'Representante de desarrollo de negocios',
+      en: 'Recruitment & Operations Specialist',
+      es: 'Especialista en Selección y Operaciones',
     },
     bio: {
-      en: 'Handles the first conversation, learns what you need, and helps define the next step.',
-      es: 'Lleva la primera conversación, entiende lo que necesitás y ayuda a definir el siguiente paso.',
+      en: 'Leads talent selection and evaluation, coordinates the day-to-day operations of digital projects, and brings clients and development teams together. Percy helps clarify priorities, keep communication flowing, and move each project forward with focus from kickoff to delivery.',
+      es: 'Se ocupa de la selección y evaluación de talento, la coordinación operativa de proyectos digitales y la colaboración entre clientes y equipos de desarrollo. También ayuda a ordenar prioridades, mantener una comunicación cercana y hacer que cada proyecto avance con claridad desde el inicio hasta la entrega.',
     },
     links: [],
   },
@@ -46,8 +46,8 @@ export const team: TeamMember[] = [
       es: 'Departamento de IT',
     },
     bio: {
-      en: 'Leads development and turns business ideas into usable software.',
-      es: 'Lidera el desarrollo y convierte ideas de negocio en software que se puede usar.',
+      en: 'Leads development and turns business ideas into useful, clear software that fits into everyday work. Franco guides each project from technical planning through delivery, focusing on reliable solutions built to grow.',
+      es: 'Lidera el desarrollo y transforma ideas de negocio en software útil, claro y fácil de incorporar al trabajo diario. Acompaña cada proyecto desde la definición técnica hasta la entrega, con foco en soluciones confiables y preparadas para crecer.',
     },
     links: [{ label: 'LinkedIn', url: 'https://www.linkedin.com/in/francoariel1492/' }],
   },

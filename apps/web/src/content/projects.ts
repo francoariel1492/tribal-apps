@@ -28,8 +28,8 @@ export const projects: Project[] = [
     screenshots: [clubMorowaPortal, clubMorowaReports],
 
     summary: {
-      en: 'Loyalty platform for a clothing brand. Customers earn points and redeem benefits, while the team manages purchases, campaigns and reports from an admin panel.',
-      es: 'Plataforma de fidelización para una marca de indumentaria. Las clientas acumulan puntos y canjean beneficios, y el equipo gestiona compras, campañas y reportes desde un panel administrativo.',
+      en: 'A loyalty experience for a clothing brand. Customers can follow their points and redeem benefits, while the team manages purchases, campaigns, vouchers, and reports from an admin panel.',
+      es: 'Una experiencia de fidelización para una marca de indumentaria. Las clientas consultan sus puntos y canjean beneficios, mientras el equipo gestiona compras, campañas, vouchers y reportes desde un panel administrativo.',
     },
     problem: {
       en: 'Keep customers coming back with a simple points program they can understand and use in store.',
@@ -45,8 +45,8 @@ export const projects: Project[] = [
     name: 'MC Pet Lovers Malta',
     screenshots: [mcPetLoversDashboard, mcPetLoversReports],
     summary: {
-      en: 'Web app to manage a pet care business in Malta: clients and their dogs, quotes, bookings, payments, calendar, reports and email notifications.',
-      es: 'Aplicación web para gestionar un negocio de cuidado de mascotas en Malta: clientes y sus perros, cotizaciones, reservas, pagos, calendario, reportes y notificaciones por email.',
+      en: 'An operations app for a pet-care business, bringing client and pet records, quotes, bookings, payments, calendar, reports, and email reminders into one system.',
+      es: 'Una aplicación operativa para un negocio de cuidado de mascotas que reúne fichas de clientes y mascotas, cotizaciones, reservas, pagos, calendario, reportes y recordatorios por email.',
     },
     problem: {
       en: 'Quotes, bookings, payments and calendars were spread across messages and spreadsheets, making it hard to see the business at a glance.',

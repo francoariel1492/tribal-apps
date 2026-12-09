@@ -88,7 +88,7 @@ export const copy: Record<Lang, SiteCopy> = {
   en: {
     documentTitle: 'Tribal Apps | Remote-first digital studio',
     metaDescription:
-      'Tribal Apps is a remote-first digital studio building websites, custom apps, and automations for small businesses and founders.',
+      'Tribal Apps is a remote-first digital studio helping small businesses and founders with clear websites, custom apps, and automations that simplify day-to-day work.',
     nav: {
       services: 'Services',
       work: 'Work',
@@ -105,7 +105,7 @@ export const copy: Record<Lang, SiteCopy> = {
       eyebrow: 'Remote-first digital studio',
       headline: 'Bring your business idea to life.',
       description:
-        'We build websites, custom apps, and automations that help your business grow and give you time back.',
+        'We help small businesses and founders grow with websites, custom apps, and automations that reduce repetitive work.',
       primaryCta: 'Tell us about your idea',
       secondaryCta: 'See our work',
       imageAlt: 'Tribal Apps logo: three connected rings in teal and coral above the wordmark.',
@@ -116,23 +116,24 @@ export const copy: Record<Lang, SiteCopy> = {
       items: [
         {
           title: 'Websites',
-          description: 'A clear online presence and an easy way for customers to get in touch.',
+          description:
+            'A clear website that explains what you offer, builds trust, and makes it easy for customers to get in touch.',
         },
         {
           title: 'Custom apps',
           description:
-            'Booking platforms, client portals, dashboards, and internal tools built around how you work.',
+            'Booking platforms, client portals, dashboards, and internal tools designed around your workflow and the way your business operates.',
         },
         {
           title: 'Automations',
           description:
-            'Integrations that connect your tools and cut repetitive work like copying data or sending routine follow-ups.',
+            'Connect the tools you already use and automate repetitive steps like moving data or sending routine follow-ups.',
         },
       ],
     },
     work: {
       eyebrow: 'Selected work',
-      title: 'Projects we are proud of',
+      title: 'Digital products for real business needs',
       problem: 'The problem',
       built: 'What we built',
       outcome: 'Verified outcome',
@@ -146,7 +147,7 @@ export const copy: Record<Lang, SiteCopy> = {
       eyebrow: 'How we work',
       title: 'From first call to launch, in three steps',
       intro:
-        'You can start with an early idea, an existing website, or a manual process you want to improve.',
+        'Start with an early idea, a manual process, or an existing tool that no longer fits. We first understand your goals and constraints, then shape a practical next step.',
       steps: [
         {
           title: 'Understand the idea',
@@ -170,13 +171,14 @@ export const copy: Record<Lang, SiteCopy> = {
       eyebrow: 'Team',
       title: 'The people you will work with',
       remote:
-        'Tribal Apps is remote-first. Our team works from different locations and collaborates online with clients through calls, written updates, and regular demos.',
+        'Tribal Apps is remote-first, bringing together people with complementary skills across locations. We work closely with clients through open conversations, clear written updates, and regular demos, keeping everyone aligned from the first idea through launch.',
       linkLabel: 'Profile',
     },
     contact: {
       eyebrow: 'Contact',
       title: 'What would you like to build?',
-      intro: 'Tell us a bit about your project and we will get back to you by email.',
+      intro:
+        'Tell us what you want to build or improve, what is getting in the way, and what you hope to achieve. We will reply by email to discuss a practical next step.',
       name: 'Name',
       email: 'Email',
       service: 'Service (optional)',
@@ -209,7 +211,7 @@ export const copy: Record<Lang, SiteCopy> = {
   es: {
     documentTitle: 'Tribal Apps | Estudio digital que trabaja en remoto',
     metaDescription:
-      'Tribal Apps es un estudio digital que trabaja en remoto y crea sitios web, aplicaciones a medida y automatizaciones para pymes y emprendedores.',
+      'Tribal Apps es un estudio digital remoto que ayuda a pymes y emprendedores con sitios web, aplicaciones a medida y automatizaciones para simplificar el trabajo diario.',
     nav: {
       services: 'Servicios',
       work: 'Trabajos',
@@ -226,7 +228,7 @@ export const copy: Record<Lang, SiteCopy> = {
       eyebrow: 'Estudio digital que trabaja en remoto',
       headline: 'Dale vida a tu idea de negocio.',
       description:
-        'Creamos sitios web, aplicaciones a medida y automatizaciones para que tu negocio crezca y vos ganes tiempo.',
+        'Ayudamos a pymes y emprendedores a crecer con sitios web, aplicaciones a medida y automatizaciones que reducen tareas repetitivas.',
       primaryCta: 'Contanos tu idea',
       secondaryCta: 'Ver nuestro trabajo',
       imageAlt:
@@ -238,23 +240,24 @@ export const copy: Record<Lang, SiteCopy> = {
       items: [
         {
           title: 'Sitios web',
-          description: 'Una presencia online clara y una forma fácil para que tus clientes te contacten.',
+          description:
+            'Un sitio claro que explica qué ofrecés, genera confianza y facilita que tus clientes se pongan en contacto.',
         },
         {
           title: 'Apps a medida',
           description:
-            'Plataformas de reservas, portales de clientes, dashboards y herramientas internas pensadas para cómo trabajás.',
+            'Plataformas de reservas, portales de clientes, dashboards y herramientas internas diseñadas para tu forma de trabajar y las necesidades de tu negocio.',
         },
         {
           title: 'Automatizaciones',
           description:
-            'Integraciones que conectan tus herramientas y eliminan tareas repetitivas, como copiar datos o enviar seguimientos.',
+            'Conectamos las herramientas que ya usás y automatizamos tareas repetitivas, como pasar datos de un sistema a otro o enviar seguimientos.',
         },
       ],
     },
     work: {
       eyebrow: 'Trabajos seleccionados',
-      title: 'Proyectos de los que estamos orgullosos',
+      title: 'Productos digitales para necesidades reales',
       problem: 'El problema',
       built: 'Lo que construimos',
       outcome: 'Resultado verificado',
@@ -268,7 +271,7 @@ export const copy: Record<Lang, SiteCopy> = {
       eyebrow: 'Cómo trabajamos',
       title: 'De la primera llamada al lanzamiento, en tres pasos',
       intro:
-        'Podés empezar con una idea inicial, un sitio web que ya tenés o un proceso manual que querés mejorar.',
+        'Podés empezar con una idea inicial, un proceso manual o una herramienta que ya no te alcanza. Primero entendemos tus objetivos y limitaciones para definir un próximo paso concreto.',
       steps: [
         {
           title: 'Entendemos la idea',
@@ -292,13 +295,14 @@ export const copy: Record<Lang, SiteCopy> = {
       eyebrow: 'Equipo',
       title: 'Las personas con las que vas a trabajar',
       remote:
-        'Tribal Apps es remote-first. Nuestro equipo trabaja desde distintas ubicaciones y colabora en línea con los clientes, con llamadas, actualizaciones por escrito y demos periódicas.',
+        'Tribal Apps trabaja en remoto y reúne personas con habilidades complementarias desde distintos lugares. Colaboramos de cerca con cada cliente mediante conversaciones abiertas, actualizaciones claras y demostraciones periódicas, para que todos avancemos en sintonía desde la primera idea hasta el lanzamiento.',
       linkLabel: 'Perfil',
     },
     contact: {
       eyebrow: 'Contacto',
       title: '¿Qué te gustaría crear?',
-      intro: 'Contanos un poco sobre tu proyecto y te respondemos por correo.',
+      intro:
+        'Contanos qué querés crear o mejorar, qué problema querés resolver y qué te gustaría lograr. Te respondemos por correo para conversar un próximo paso concreto.',
       name: 'Nombre',
       email: 'Correo electrónico',
       service: 'Servicio (opcional)',

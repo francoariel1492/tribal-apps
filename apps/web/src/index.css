@@ -281,7 +281,6 @@
 .avatar-ring {
   position: relative;
   isolation: isolate;
-  align-self: flex-start;
   display: inline-flex;
   border-radius: 9999px;
 }

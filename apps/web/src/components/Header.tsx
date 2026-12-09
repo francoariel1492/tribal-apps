@@ -98,13 +98,13 @@ export function Header({ lang, t, hasWork }: HeaderProps) {
           aria-label={t.nav.menu}
           className="border-t border-line bg-paper px-5 pb-6 pt-2 md:hidden"
         >
-          <ul className="flex flex-col">
+          <ul className="flex flex-col text-center">
             {links.map((link) => (
               <li key={link.id} className="border-b border-line">
                 <a
                   href={`#${link.id}`}
                   onClick={closeMenu}
-                  className="flex min-h-12 items-center text-lg text-ink"
+                  className="flex min-h-12 items-center justify-center text-lg text-ink"
                 >
                   {link.label}
                 </a>
@@ -114,13 +114,13 @@ export function Header({ lang, t, hasWork }: HeaderProps) {
               <a
                 href="#contact"
                 onClick={closeMenu}
-                className="flex min-h-12 items-center text-lg text-ink"
+                className="flex min-h-12 items-center justify-center text-lg text-ink"
               >
                 {t.nav.contact}
               </a>
             </li>
           </ul>
-          <div className="mt-5 flex items-center gap-3">
+          <div className="mt-5 flex items-center justify-center gap-3">
             <LanguageSwitcher lang={lang} label={t.switchLanguage} />
           </div>
         </nav>

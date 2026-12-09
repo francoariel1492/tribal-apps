@@ -11,9 +11,9 @@ export function Hero({ t, hasWork }: HeroProps) {
   return (
     <section id="top" className="relative overflow-hidden">
       <div aria-hidden="true" className="hero-grid pointer-events-none absolute inset-0" />
-      <div className="relative mx-auto grid max-w-6xl items-center gap-14 px-5 pb-20 pt-14 sm:px-8 md:grid-cols-12 md:gap-10 md:pb-28 md:pt-24">
+      <div className="relative mx-auto grid max-w-6xl items-center gap-10 px-5 pb-14 pt-10 sm:px-8 md:grid-cols-12 md:gap-10 md:pb-28 md:pt-24">
         <div className="animate-rise text-center md:col-span-7 md:text-left">
-          <p className="eyebrow flex items-center justify-center gap-3 md:justify-start">
+          <p className="eyebrow flex flex-col items-center gap-3 text-center md:flex-row md:justify-start md:text-left">
             <span aria-hidden="true" className="live-dot" />
             {t.hero.eyebrow}
           </p>
@@ -35,7 +35,7 @@ export function Hero({ t, hasWork }: HeroProps) {
           </div>
         </div>
 
-        <div className="relative md:col-span-5 md:translate-y-10">
+        <div className="relative mx-auto w-full max-w-[20rem] sm:max-w-sm md:col-span-5 md:max-w-none md:translate-y-10">
           <div className="animate-rise relative overflow-hidden rounded-[2rem] bg-panel shadow-2xl shadow-black/10 [animation-delay:150ms]">
             <img
               src={logo}

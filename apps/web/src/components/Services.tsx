@@ -23,12 +23,12 @@ export function Services({ t }: { t: SiteCopy }) {
               >
                 <Reveal
                   delay={index * 120}
-                  className="grid grid-cols-[2.5rem_1fr] gap-4 sm:grid-cols-[3rem_1fr] sm:gap-6"
+                  className="grid grid-cols-1 justify-items-center gap-3 text-center md:grid-cols-[3rem_1fr] md:justify-items-start md:gap-6 md:text-left"
                 >
                   <span className="font-display text-2xl text-accent">0{index + 1}</span>
                   <div>
                     <h3 className="text-xl font-semibold tracking-tight">{item.title}</h3>
-                    <p className="mt-2 max-w-xl text-base leading-relaxed text-muted">
+                    <p className="mx-auto mt-2 max-w-xl text-base leading-relaxed text-muted md:mx-0">
                       {item.description}
                     </p>
                   </div>
