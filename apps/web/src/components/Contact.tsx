@@ -77,6 +77,36 @@ export function Contact({ t }: { t: SiteCopy }) {
           <p className="eyebrow">{t.contact.eyebrow}</p>
           <h2 className="section-title mt-4">{t.contact.title}</h2>
           <p className="mx-auto mt-6 max-w-md leading-relaxed text-muted md:mx-0">{t.contact.intro}</p>
+          <div className="mt-8 flex flex-wrap justify-center gap-3 md:justify-start">
+            <a
+              href="https://www.instagram.com/tribalapps.tech/"
+              className="inline-flex min-h-11 items-center gap-2 rounded-full border border-line px-5 text-sm font-medium transition-colors hover:border-accent hover:text-accent"
+            >
+              <svg aria-hidden="true" className="size-5" viewBox="0 0 24 24" fill="none" stroke={`url(#${id}-instagram-gradient)`} strokeWidth="1.8">
+                <defs>
+                  <linearGradient id={`${id}-instagram-gradient`} x1="0" y1="24" x2="24" y2="0" gradientUnits="userSpaceOnUse">
+                    <stop stopColor="#FCAF45" />
+                    <stop offset="0.5" stopColor="#E1306C" />
+                    <stop offset="1" stopColor="#833AB4" />
+                  </linearGradient>
+                </defs>
+                <rect x="3" y="3" width="18" height="18" rx="5" />
+                <circle cx="12" cy="12" r="4" />
+                <circle cx="17.5" cy="6.5" r="0.8" fill={`url(#${id}-instagram-gradient)`} stroke="none" />
+              </svg>
+              Instagram
+            </a>
+            <a
+              href="https://wa.me/393497077518"
+              className="inline-flex min-h-11 items-center gap-2 rounded-full border border-line px-5 text-sm font-medium transition-colors hover:border-accent hover:text-accent"
+            >
+              <svg aria-hidden="true" className="size-5" viewBox="0 0 24 24" fill="none" stroke="#25D366" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round">
+                <path d="M20.5 11.6a8.5 8.5 0 0 1-12.6 7.5L3.5 20.5l1.4-4.4a8.5 8.5 0 1 1 15.6-4.5Z" />
+                <path d="M8.5 8.3c.4-.5.8-.5 1.1-.1l.9 1.4c.2.3.1.6-.2.9l-.5.5a6.8 6.8 0 0 0 3.2 3.2l.5-.5c.3-.3.6-.4.9-.2l1.4.9c.4.3.4.7-.1 1.1-.5.5-1.3.8-2.1.5a9.5 9.5 0 0 1-5.6-5.6c-.3-.8 0-1.6.5-2.1Z" />
+              </svg>
+              WhatsApp
+            </a>
+          </div>
         </div>
 
         <div className="md:col-span-6 md:col-start-7">

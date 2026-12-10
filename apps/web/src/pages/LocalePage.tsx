@@ -5,6 +5,7 @@ import { Footer } from '../components/Footer';
 import { Header } from '../components/Header';
 import { Hero } from '../components/Hero';
 import { Process } from '../components/Process';
+import { Reviews } from '../components/Reviews';
 import { Services } from '../components/Services';
 import { Team } from '../components/Team';
 import { Ticker } from '../components/Ticker';
@@ -56,6 +57,7 @@ export function LocalePage() {
         <Hero lang={lang} t={t} hasWork={hasWork} />
         <Ticker t={t} />
         {hasWork && <Work lang={lang} t={t} />}
+        <Reviews t={t} />
         <Services t={t} />
         <Process t={t} />
         <Team lang={lang} t={t} />

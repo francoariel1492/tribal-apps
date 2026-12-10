@@ -6,7 +6,7 @@ export function isLang(value: string | undefined): value is Lang {
   return value === 'en' || value === 'es';
 }
 
-export const SECTION_IDS = ['services', 'work', 'process', 'team', 'contact'] as const;
+export const SECTION_IDS = ['services', 'work', 'reviews', 'process', 'team', 'contact'] as const;
 export type SectionId = (typeof SECTION_IDS)[number];
 
 export type ServiceValue = 'website' | 'app' | 'automation' | 'unsure';
@@ -41,6 +41,16 @@ export interface SiteCopy {
     previous: string;
     next: string;
     goTo: string;
+  };
+  reviews: {
+    eyebrow: string;
+    title: string;
+    intro: string;
+    screenshotAlt: string;
+    enlarge: string;
+    previous: string;
+    next: string;
+    position: string;
   };
   process: {
     eyebrow: string;
@@ -92,6 +102,7 @@ export const copy: Record<Lang, SiteCopy> = {
     nav: {
       services: 'Services',
       work: 'Work',
+      reviews: 'Reviews',
       process: 'How we work',
       team: 'Team',
       contact: 'Contact',
@@ -142,6 +153,16 @@ export const copy: Record<Lang, SiteCopy> = {
       previous: 'Previous screenshot',
       next: 'Next screenshot',
       goTo: 'Show screenshot',
+    },
+    reviews: {
+      eyebrow: 'Client reviews',
+      title: 'The people behind the projects',
+      intro: 'Recommendations shared by our clients on LinkedIn.',
+      screenshotAlt: 'LinkedIn recommendation from',
+      enlarge: 'View full-size screenshot (opens in a new tab)',
+      previous: 'Previous review',
+      next: 'Next review',
+      position: 'Review',
     },
     process: {
       eyebrow: 'How we work',
@@ -215,6 +236,7 @@ export const copy: Record<Lang, SiteCopy> = {
     nav: {
       services: 'Servicios',
       work: 'Trabajos',
+      reviews: 'Reseñas',
       process: 'Cómo trabajamos',
       team: 'Equipo',
       contact: 'Contacto',
@@ -266,6 +288,16 @@ export const copy: Record<Lang, SiteCopy> = {
       previous: 'Captura anterior',
       next: 'Captura siguiente',
       goTo: 'Ver captura',
+    },
+    reviews: {
+      eyebrow: 'Opiniones de clientes',
+      title: 'Las personas detrás de los proyectos',
+      intro: 'Recomendaciones que nuestros clientes compartieron en LinkedIn.',
+      screenshotAlt: 'Recomendación en LinkedIn de',
+      enlarge: 'Ver captura completa (se abre en otra pestaña)',
+      previous: 'Reseña anterior',
+      next: 'Reseña siguiente',
+      position: 'Reseña',
     },
     process: {
       eyebrow: 'Cómo trabajamos',

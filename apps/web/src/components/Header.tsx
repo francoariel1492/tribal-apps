@@ -18,6 +18,7 @@ export function Header({ lang, t, hasWork }: HeaderProps) {
 
   const links = [
     ...(hasWork ? [{ id: 'work', label: t.nav.work }] : []),
+    { id: 'reviews', label: t.nav.reviews },
     { id: 'services', label: t.nav.services },
     { id: 'process', label: t.nav.process },
     { id: 'team', label: t.nav.team },
@@ -54,7 +55,7 @@ export function Header({ lang, t, hasWork }: HeaderProps) {
           <span className="text-base font-semibold tracking-tight">Tribal Apps</span>
         </Link>
 
-        <nav aria-label={t.nav.menu} className="hidden md:block">
+        <nav aria-label={t.nav.menu} className="hidden lg:block">
           <ul className="flex items-center gap-7 text-sm text-muted">
             {links.map((link) => (
               <li key={link.id}>
@@ -67,17 +68,17 @@ export function Header({ lang, t, hasWork }: HeaderProps) {
         </nav>
 
         <div className="flex items-center gap-2">
-          <div className="hidden md:block">
+          <div className="hidden lg:block">
             <LanguageSwitcher lang={lang} label={t.switchLanguage} />
           </div>
           <ThemeToggle t={t} />
-          <a href="#contact" className="btn-primary hidden min-h-11 px-5 md:inline-flex">
+          <a href="#contact" className="btn-primary hidden min-h-11 px-5 lg:inline-flex">
             {t.nav.contact}
           </a>
           <button
             ref={menuButtonRef}
             type="button"
-            className="inline-flex size-11 items-center justify-center rounded-full border border-line text-ink md:hidden"
+            className="inline-flex size-11 items-center justify-center rounded-full border border-line text-ink lg:hidden"
             aria-expanded={menuOpen}
             aria-controls={menuId}
             aria-label={t.nav.menu}
@@ -96,7 +97,7 @@ export function Header({ lang, t, hasWork }: HeaderProps) {
         <nav
           id={menuId}
           aria-label={t.nav.menu}
-          className="border-t border-line bg-paper px-5 pb-6 pt-2 md:hidden"
+          className="border-t border-line bg-paper px-5 pb-6 pt-2 lg:hidden"
         >
           <ul className="flex flex-col text-center">
             {links.map((link) => (
